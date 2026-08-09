@@ -1,0 +1,23 @@
+{
+  "name": "SmartVoice AI Pro",
+  "short_name": "SmartVoice",
+  "description": "Premium browser-based Text-to-Speech with 100+ languages, male/female voices, and a glassmorphism UI.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0A0B1A",
+  "theme_color": "#7C5CFC",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
